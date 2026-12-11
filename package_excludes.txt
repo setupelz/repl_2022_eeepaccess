@@ -1,0 +1,21 @@
+# Files that never go into the public repository (root-anchored).
+# Downloaded inputs (QoG/ICRG, IEA, World Bank) and the hand-placed Global Data Lab file: terms bar
+# redistribution or the source is versioned upstream (README, Inputs).
+/Data/raw/qog_std_ts_jan21.csv
+/Data/raw/wdi_202111.csv
+/Data/raw/livwell.csv
+/Data/raw/iea_policies_v3.json
+/Data/raw/wb_countries.json
+/Data/raw/OGHIST.xlsx
+/Data/raw/GDL-*.xlsx
+# Processed MTF microdata with household, area and survey-design identifiers
+# (public on Harvard Dataverse doi:10.7910/DVN/DP2V5I; Code/provenance/make_fig1_input.R names the download).
+/Data/raw/allcountries_cleaned.csv
+# Rebuilt by run_all.R; holds country-level ICRG and GDL values.
+/Data/processed/
+# The authors' other working files (GDL extracts, Enterprise Surveys, a third-party report,
+# policy-coding extracts with coder names), drafts, superseded outputs and colleagues' papers.
+/_local/
+/_not_for_release/
+# Dataverse upload package for UNPHF4 (uploaded by the authors, not part of the repo).
+/deposit/

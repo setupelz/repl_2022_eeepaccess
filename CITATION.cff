@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this replication archive, please cite the article below."
+title: "Replication archive for: Conceptual and Institutional Prerequisites for Guiding Equitable Progress Towards Universal Rural Electrification"
+authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Brutschin
+    given-names: Elina
+  - family-names: Pachauri
+    given-names: Shonali
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.7910/DVN/UNPHF4
+    description: "Replication archive named in the article, Harvard Dataverse"
+preferred-citation:
+  type: article
+  title: "Conceptual and Institutional Prerequisites for Guiding Equitable Progress Towards Universal Rural Electrification"
+  authors:
+  - family-names: Pelz
+    given-names: Setu
+  - family-names: Brutschin
+    given-names: Elina
+  - family-names: Pachauri
+    given-names: Shonali
+  journal: "Economics of Energy & Environmental Policy"
+  volume: 11
+  issue: 1
+  year: 2022
+  doi: 10.5547/2160-5890.11.1.spel

@@ -1,0 +1,16 @@
+"row","col","r"
+"GDPpc(log)","QoG",0.245146963987983
+"RurPop","QoG",-0.158346647788269
+"PopDen","QoG",-0.0152963725272849
+"Pop(log)","QoG",0.00570337808292535
+"Polity2","QoG",0.133980641084062
+"RurPop","GDPpc(log)",-0.749874856266719
+"PopDen","GDPpc(log)",-0.185626085961442
+"Pop(log)","GDPpc(log)",-0.202077162556978
+"Polity2","GDPpc(log)",0.352380792636582
+"PopDen","RurPop",0.250503381191165
+"Pop(log)","RurPop",0.171748222798842
+"Polity2","RurPop",-0.242156430843717
+"Pop(log)","PopDen",0.379025499211098
+"Polity2","PopDen",0.0206491912040317
+"Polity2","Pop(log)",-0.0464559975183858

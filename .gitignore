@@ -1,0 +1,32 @@
+# R environment
+renv/library/
+renv/staging/
+renv/local/
+renv/cellar/
+renv/sandbox/
+.Rproj.user/
+.Rhistory
+.RData
+*.RData
+Rplots.pdf
+__pycache__/
+
+# Not for release: the authors' working files, drafts, superseded outputs (package_excludes.txt)
+/_not_for_release/
+/_local/
+/logs/
+# Dataverse upload package for doi:10.7910/DVN/UNPHF4 (the authors upload it)
+/deposit/
+
+# Raw inputs: only the shipped extracts are tracked. The rest are downloaded by
+# Code/00_download_inputs.R (QoG/ICRG, IEA terms bar redistribution), placed by hand (Global
+# Data Lab terms) or downloaded from Dataverse (allcountries_cleaned.csv holds identifiers).
+/Data/raw/*
+!/Data/raw/fig1_input.csv
+!/Data/raw/iea_policies_wayback_2021.csv
+# Rebuilt by run_all.R; fig2_values.csv (GDL) and fig4_values.csv (ICRG) stay here, unshipped
+/Data/processed/
+
+# OS / editor
+.DS_Store
+*~
