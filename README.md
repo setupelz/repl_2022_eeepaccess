@@ -1,5 +1,9 @@
 # Conceptual and Institutional Prerequisites for Guiding Equitable Progress Towards Universal Rural Electrification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122638.svg)](https://doi.org/10.5281/zenodo.25122638)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122638 (all versions).
+
 Replication archive for Pelz, S., Brutschin, E. and Pachauri, S. (2022). Conceptual and Institutional Prerequisites for Guiding Equitable Progress Towards Universal Rural Electrification. *Economics of Energy & Environmental Policy* 11(1). https://doi.org/10.5547/2160-5890.11.1.spel
 
 The article names Harvard Dataverse doi:10.7910/DVN/UNPHF4 as its replication archive. How to cite: `CITATION.cff`. Replication notes: `REPLICATION.md`.
